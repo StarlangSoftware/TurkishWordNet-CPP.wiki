@@ -43,11 +43,11 @@ For instance, all the relations in a synset,
 
 ## Synonym
 
-The literals inside the Synonym are found as index based with the following method.
+The literals inside the Synonym can be found as index based with the following method.
 
 	Literal getLiteral(int index)
 
-For example, all the literals inside a synonym can be found as the following:
+For example, all the literals inside a synonym can be found with the following:
 
 	for (int i = 0; i < synonym.literalSize(); i++){
 		literal = synonym.getLiteral(i);
